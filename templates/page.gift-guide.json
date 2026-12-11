@@ -121,7 +121,7 @@
         "header": "GOFRANCK GIFT CARD",
         "text": "",
         "image_aspect_ratio": 75,
-        "product_1": "gift-card",
+        "product_1": "gift-card-2",
         "product_2": "",
         "product_3": "",
         "product_4": "",
@@ -218,7 +218,7 @@
       "custom_css": [],
       "name": "t:sections.featured-product.presets.name",
       "settings": {
-        "product": "gift-card",
+        "product": "gift-card-2",
         "color_scheme": "background-1",
         "secondary_background": false,
         "hide_variants": false,
